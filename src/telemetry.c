@@ -9,3 +9,5 @@ enum mission_status mission_status_for(int oxygen, int reactor_temp) {
 const char *mission_status_name(enum mission_status status) {
     return status == MISSION_GO ? "GO" : "NO-GO";
 }
+
+// comment 1
